@@ -1,0 +1,9 @@
+playwright
+faster-whisper
+librosa
+soundfile
+sounddevice
+pyttsx3
+pydantic
+langchain-core
+langchain-ollama

@@ -1,0 +1,8 @@
+# Contains your Zepto login cookies / tokens - never share or commit
+zepto_session/
+__pycache__/
+venv/
+.venv/
+.env
+*.wav
+*.mp3
